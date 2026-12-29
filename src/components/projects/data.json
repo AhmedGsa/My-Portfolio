@@ -14,6 +14,13 @@
         "url": "https://play.google.com/store/apps/details?id=sa.newmedia.eva"
     },
     {
+        "id": 15,
+        "name": "Few-Shot Brain Tumor Segmentation",
+        "description": "Built a brain MRI segmentation pipeline using UniverSeg to identify gliomas and their subregions from multimodal scans. The project combines intelligent support-slice selection with a web app for uploading scans, viewing results, and downloading BraTS-style segmentations.",
+        "image": "/images/universeg.png",
+        "url": "https://github.com/AhmedGsa/Brain-Tumor-Segmentation"
+    },
+    {
         "id": 3,
         "name": "Methani",
         "description": "Methani is an Algerian marketplace for heavy machinery that connects buyers, sellers, and renters of trucks, excavators, and other equipment. It also helps users find specialized drivers, request technical inspections, and arrange equipment transport across wilayas.",
