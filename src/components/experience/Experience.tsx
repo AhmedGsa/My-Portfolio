@@ -11,7 +11,9 @@ export default function Experience() {
             <hr />
             <Job title="Backend Developer" company="Createch" date="July 2023 - April 2024" image='/images/createch.jpeg' />
             <hr />
-            <Job title="Backend Developer" company="Megasoft Office" date="May 2024 - Present" image='/images/megasoft.jpeg' />
+            <Job title="Software Engineer" company="Megasoft Office" date="May 2024 - Present" image='/images/megasoft.svg' />
+            <hr />
+            <Job title="Software Engineer" company="Diraya Inc." date="July 2025 - Present" image='/images/diraya.png' />
         </div>
         
     </section>
